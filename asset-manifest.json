@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/gcs-mavlink/static/css/main.bc61850c.css",
-    "main.js": "/gcs-mavlink/static/js/main.355eb8e5.js",
+    "main.js": "/gcs-mavlink/static/js/main.d69fa3d5.js",
     "index.html": "/gcs-mavlink/index.html",
     "main.bc61850c.css.map": "/gcs-mavlink/static/css/main.bc61850c.css.map",
-    "main.355eb8e5.js.map": "/gcs-mavlink/static/js/main.355eb8e5.js.map"
+    "main.d69fa3d5.js.map": "/gcs-mavlink/static/js/main.d69fa3d5.js.map"
   },
   "entrypoints": [
     "static/css/main.bc61850c.css",
-    "static/js/main.355eb8e5.js"
+    "static/js/main.d69fa3d5.js"
   ]
 }
